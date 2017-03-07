@@ -11,4 +11,3 @@ Currently the Service is a state of transition. We are moving from our old Servi
    - Rest API v1 
      - [data](service-v1-data)
      - [proxy](service-v1-proxy)
-   - [Qliksense coupling](qliksense-coupling)
